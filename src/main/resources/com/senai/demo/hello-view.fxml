@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.DropdownButton?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="337.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane layoutY="-1.0" prefHeight="55.0" prefWidth="600.0" style="-fx-background-color: green;">
+         <children>
+            <Text layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Convertor de temperatura" textAlignment="CENTER" wrappingWidth="600.0">
+               <font>
+                  <Font name="Bodoni MT Condensed" size="43.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <TextField id="intTemperatura" layoutX="131.0" layoutY="92.0" />
+      <Text layoutX="9.0" layoutY="112.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Digite a temperatura: ">
+         <font>
+            <Font name="Bodoni MT Condensed" size="20.0" />
+         </font></Text>
+      <DropdownButton id="idEscolha" layoutX="96.0" layoutY="149.0" prefHeight="17.0" prefWidth="887.0">
+          <items>
+              <MenuItem text="Choice 1" />
+              <MenuItem text="Choice 2" />
+              <MenuItem text="Choice 3" />
+          </items>
+      </DropdownButton>
+      <DropdownButton id="idEscolha" layoutX="96.0" layoutY="183.0" prefHeight="17.0" prefWidth="887.0">
+         <items>
+            <MenuItem text="Choice 1" />
+            <MenuItem text="Choice 2" />
+            <MenuItem text="Choice 3" />
+         </items>
+      </DropdownButton>
+      <Text layoutX="24.0" layoutY="162.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DE" wrappingWidth="23.103515625" />
+      <Text layoutX="24.0" layoutY="196.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Para" />
+      <Button id="btnConveter" layoutX="18.0" layoutY="219.0" mnemonicParsing="false" text="Conveter" />
+      <Button id="btnEditar" layoutX="20.0" layoutY="270.0" mnemonicParsing="false" text="Editar" />
+      <TextField id="intResposta" layoutX="108.0" layoutY="221.0" />
+      <ImageView fitHeight="221.0" fitWidth="217.0" layoutX="346.0" layoutY="80.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../../../Downloads/Captura%20de%20tela_28-1-2026_105835_www.bing.com.jpeg" />
+         </image>
+      </ImageView>
+   </children>
+</Pane>
